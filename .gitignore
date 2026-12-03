@@ -1,0 +1,46 @@
+# ---- Gradle / 构建产物 ----
+.gradle/
+build/
+app/build/
+.kotlin/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# 本地放的 Gradle 发行包（由 gradlew 自动下载，不需要进仓库）
+.tools/
+
+# 打包输出的 APK / AAB（用 scripts/build-release.ps1 随时重新生成）
+dist/
+*.apk
+*.aab
+*.ap_
+*.dex
+output-metadata.json
+
+# ---- 本机配置 ----
+# 里面是本机 Android SDK 路径，每台电脑不同
+local.properties
+
+# ---- 签名密钥：绝对不能提交 ----
+*.jks
+*.keystore
+keystore.properties
+
+# ---- IDE ----
+.idea/
+*.iml
+.vscode/
+.fleet/
+
+# ---- 系统文件 ----
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---- 日志 ----
+*.log
+*.hprof
+
+# ---- 改版前的本地源码备份（v1.3），Git 历史接管后不再需要 ----
+_backup_v1.3/
